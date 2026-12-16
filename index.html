@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ser maestrIA · Donde la vocación se encuentra con la innovación</title>
+<meta name="claude:search" content="Sitio de Ser maestrIA con la memoria interactiva del programa de acompañamiento a escuelas de Arias, Córdoba, sobre inteligencia artificial y bienestar docente, con la presentación y el contacto de Ser maestrIA. Se navega por secciones: talleres en tarjetas con fotos y ficha completa, encuesta diagnóstica con gráficos, voces de la comunidad, galería y quiénes somos. Estética de papel, degradés granulados en azul lavanda y durazno y letra manuscrita.">
+<link rel="icon" href="img/logo/isotipo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a href="#main" class="pill" style="position:absolute;left:-9999px;top:8px;z-index:99" onfocus="this.style.left='8px'" onblur="this.style.left='-9999px'">Saltar al contenido</a>
+
+<nav class="nav" aria-label="Navegación principal">
+ <div class="wrap">
+  <a class="brand" href="#inicio"><img src="img/logo/isotipo.png" alt="" width="38" height="44"><span>Ser maestr<b class="ia">IA</b></span></a>
+  <div class="links"><a href="#inicio" data-v="inicio">Inicio</a><a href="#ser-maestria" data-v="sm" class="hl">Ser maestrIA</a><a href="#talleres" data-v="talleres">Talleres</a><a href="#encuesta" data-v="miradas">Miradas</a><a href="#materiales" data-v="materiales">Materiales</a></div>
+  <div class="tools">
+   <a class="pill" href="#contacto">Contacto</a>
+   <button class="ib" id="bTheme" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro u oscuro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+   
+  </div>
+ </div>
+</nav>
+<nav class="tabbar" aria-label="Secciones">
+ <a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Inicio</a>
+ <a href="#ser-maestria" data-v="sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><circle cx="16.5" cy="9" r="2.6"/><path d="M3 20c0-3.6 2.7-6 6-6s6 2.4 6 6M14 20c.3-2.8 1.7-4.6 4-4.6 2 0 3 1.6 3 4.6"/></svg>Nosotras</a>
+ <a href="#talleres" data-v="talleres"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Talleres</a>
+ <a href="#encuesta" data-v="miradas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Miradas</a>
+ <a href="#materiales" data-v="materiales"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7"/></svg>Materiales</a>
+</nav>
+
+<main id="main">
+<!-- ============ INICIO ============ -->
+<div class="view" data-view="inicio">
+<header class="hero">
+ <div class="wrap">
+  <p class="bk">Ser maestr<b>IA</b></p>
+  <h1>Donde la <em>vocación</em> se encuentra con la <em>innovación</em></h1>
+  <p class="lead"><span class="inst">Memoria del programa de acompañamiento a las escuelas de Arias (Córdoba): talleres, voces de la comunidad, materiales y contacto.</span></p>
+ </div>
+ <div class="railbox" aria-roledescription="carrusel" aria-label="Talleres del programa">
+  <button class="arr l" id="rp" aria-label="Talleres anteriores">‹</button>
+  <div class="rail" id="rail"></div>
+  <button class="arr r" id="rn" aria-label="Talleres siguientes">›</button>
+ </div>
+ <p class="railnote"><span>14 encuentros con escuelas de Arias. Tocá una tarjeta para ver el taller completo.</span><a class="pill out" href="#talleres">Ver la lista completa</a></p>
+</header>
+<div class="who" id="s-sm">
+ <div class="wrap">
+  <div>
+   <p class="kick">Ser maestrIA</p><h2 class="wh">¿Quiénes somos?</h2>
+   <p>A partir de nuestra experiencia y de la aplicación práctica de nuevas tecnologías en diferentes ámbitos, creamos Ser maestrIA con un propósito claro: ayudar a que más personas comprendan e incorporen la Inteligencia Artificial de una manera práctica, consciente y cercana.</p>
+   <p>Creemos que la IA no viene a reemplazar el conocimiento ni la experiencia, sino a potenciarlos. Por eso desarrollamos capacitaciones y recursos que combinan tecnología, pensamiento crítico y aprendizaje desde una mirada humana, acompañando tanto a personas como a instituciones en este proceso.</p>
+  </div>
+  <figure class="duo" style="margin:0 auto"><span class="tape b"></span><img src="img/equipo/elsa-y-ale.jpg" alt="Elsa y Ale, las formadoras de Ser maestrIA, sonriendo juntas." loading="lazy"><span style="left:22%">Elsa</span><span style="right:18%">Ale</span></figure>
+ </div>
+</div>
+<div class="off">
+ <div class="wrap">
+  <h2>¿Qué ofrecemos?</h2>
+  <p class="sub">Propuestas de formación y acompañamiento que integran Inteligencia Artificial, inteligencia emocional y bienestar, desde una mirada práctica y humana.</p>
+  <div class="svc">
+   <article class="sv"><div class="hd" style="--p:20% 30%"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 42h36M9 42V22h30v20M5 22l19-10 19 10M24 4v8M24 4h7v4h-7M20 42v-9h8v9M14 27v5M34 27v5"/></svg><span>Instituciones</span></div>
+    <div class="bd"><h3>Instituciones</h3><p>Acompañamos a instituciones educativas en la incorporación consciente de la Inteligencia Artificial mediante procesos de formación y acompañamiento adaptados a sus necesidades. La propuesta integra tecnología, pensamiento crítico y bienestar para fortalecer las prácticas pedagógicas desde una mirada humana y contextualizada.</p><p class="md"><b>Modalidad:</b> Presencial · Grupal</p><a class="pill" href="#contacto">Escribinos</a></div></article>
+   <article class="sv"><div class="hd" style="--p:70% 40%"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M8 14h20a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H16l-6 5v-5H8a4 4 0 0 1-4-4V18a4 4 0 0 1 4-4z"/><path d="M32 20h6a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-1v4l-5-4h-6"/><circle cx="12" cy="23" r="1" fill="currentColor"/><circle cx="18" cy="23" r="1" fill="currentColor"/><circle cx="24" cy="23" r="1" fill="currentColor"/><path d="M38 6a3 3 0 1 1 3 3v2M41 14v.5"/></svg><span>Asesoramiento</span></div>
+    <div class="bd"><h3>Asesoramiento</h3><p>Dos modalidades de acompañamiento: una Masterclass de un encuentro sobre un tema específico, y un Asesoramiento Personalizado en varios encuentros con seguimiento. Ambas integran Inteligencia Artificial, inteligencia emocional y bienestar.</p><p class="md"><b>Modalidad:</b> Individual / Grupos reducidos · Online / Presencial</p><a class="pill" href="#modalidades" id="toMods">Más sobre la propuesta</a></div></article>
+   <article class="sv"><div class="hd" style="--p:40% 80%"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 42h36M8 38h32M9 18h30M24 6L8 14v4h32v-4zM12 18v20M19 18v20M29 18v20M36 18v20"/></svg><span>Municipios</span></div>
+    <div class="bd"><h3>Municipios</h3><p>Acompañamos a municipios en el desarrollo de programas de formación destinados a sus instituciones educativas, integrando Inteligencia Artificial, bienestar y desarrollo humano desde una mirada práctica, ética y contextualizada. Cada propuesta se adapta a las necesidades del territorio y a los objetivos de la gestión, promoviendo procesos de transformación sostenibles en la comunidad educativa.</p><p class="md"><b>Modalidad:</b> Presencial · Grupal</p><a class="pill" href="#contacto">Escribinos</a></div></article>
+  </div>
+  <div class="mods" id="mods">
+   <div class="mdl"><h3>Masterclass</h3><p class="tag">MODALIDAD: Virtual / Presencial · Individual / Grupal</p><p>Un único encuentro de formación participativa en torno a un tema específico, definido previamente a partir de un breve sondeo de intereses y necesidades. Combina una breve parte teórica con ejemplos, una actividad práctica y herramientas concretas, integrando Inteligencia Artificial, inteligencia emocional y bienestar para brindar estrategias aplicables a la realidad.</p></div>
+   <div class="mdl"><h3>Asesoramiento personalizado</h3><p class="tag">MODALIDAD: Virtual · Individual / Grupal</p><p>Un proceso de acompañamiento personalizado, diseñado para abordar objetivos y desafíos específicos de cada persona, equipo o institución. A diferencia de una capacitación puntual, se desarrolla a lo largo de varios encuentros, con seguimiento continuo y estrategias que se adaptan según los avances. En cada encuentro se proponen actividades prácticas y recursos personalizados que favorecen la aplicación de lo trabajado.</p></div>
+  </div>
+ </div>
+</div>
+
+
+<div class="band" aria-label="Impacto del programa">
+ <div class="wrap">
+  <div class="kp" id="kp">
+   <div><b data-n="11">11</b><span>establecimientos inscriptos</span></div>
+   <div><b data-n="14">14</b><span>encuentros realizados</span></div>
+   <div><b data-n="271">271</b><span>docentes capacitados</span></div>
+   <div><b data-n="177">177</b><span>estudiantes capacitados</span></div>
+  </div>
+  <p class="note"><span class="hand">Datos al 08/10/2026.</span> Incluye a las 140 personas que participaron del Taller IA.</p>
+ </div>
+</div>
+
+<section>
+ <div class="wrap">
+  <div class="ab">
+   <div>
+    <p class="kick">Sobre el proyecto</p>
+    <h2>Integrar la IA en la escuela de manera consciente, ética y pedagógica</h2>
+    <p class="intro">Programa desarrollado por Ser maestrIA y promovido por la Municipalidad de Arias, en el marco del Programa Provincial de Coordinaciones Locales de Educación (CLE). Acompaña a cada institución a construir sus propias respuestas frente a la IA, integrando tecnología, bienestar y desarrollo humano.</p>
+    <div class="btns"><a class="pill" href="#talleres">Ver los talleres</a><a class="pill out" href="#encuesta">Ver la encuesta diagnóstica</a></div>
+   </div>
+   <div class="col" id="col" aria-hidden="true"></div>
+  </div>
+  <div class="pts" aria-label="Claves del programa">
+   <div style="--d:#E9A285"><h3>Situado</h3><p>Parte de una encuesta a docentes y directivos para responder a cada comunidad.</p></div>
+   <div style="--d:#8260B7"><h3>Presencial</h3><p>Encuentros en cada institución, acompañados por ebooks propios.</p></div>
+   <div style="--d:#5866B0"><h3>Integral</h3><p>IA aplicada, inteligencia emocional y recursos prácticos, con devolución tras cada encuentro.</p></div>
+  </div>
+ </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="ct" id="contacto-box">
+ <div class="wrap">
+  <div><h2>Contacto</h2><p class="lead">Si tenés dudas o querés conocer cuál es la propuesta que mejor se adapta a tus necesidades, escribinos.</p></div>
+  <div class="cl">
+   <a class="ci" href="https://wa.me/5493468642652" target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#25D366"/><path fill="#fff" d="M16 7a9 9 0 0 0-7.8 13.5L7 25l4.6-1.2A9 9 0 1 0 16 7zm0 16.4a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.7.7.7-2.6-.2-.3A7.4 7.4 0 1 1 16 23.4zm4.1-5.5c-.2-.1-1.3-.7-1.5-.7s-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6 6 0 0 1-3-2.6c-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.4a.8.8 0 0 0-.6.3 2.5 2.5 0 0 0-.8 1.9 4.4 4.4 0 0 0 .9 2.3 10 10 0 0 0 3.8 3.4c1.4.6 2 .7 2.7.6a2.3 2.3 0 0 0 1.5-1.1 1.9 1.9 0 0 0 .1-1.1c0-.1-.2-.2-.4-.3z"/></svg><span><b>3468 64-2652 · Ale</b><small>Escribir por WhatsApp</small></span></a>
+   <a class="ci" href="https://wa.me/5493468407783" target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#25D366"/><path fill="#fff" d="M16 7a9 9 0 0 0-7.8 13.5L7 25l4.6-1.2A9 9 0 1 0 16 7zm0 16.4a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.7.7.7-2.6-.2-.3A7.4 7.4 0 1 1 16 23.4zm4.1-5.5c-.2-.1-1.3-.7-1.5-.7s-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6 6 0 0 1-3-2.6c-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.4a.8.8 0 0 0-.6.3 2.5 2.5 0 0 0-.8 1.9 4.4 4.4 0 0 0 .9 2.3 10 10 0 0 0 3.8 3.4c1.4.6 2 .7 2.7.6a2.3 2.3 0 0 0 1.5-1.1 1.9 1.9 0 0 0 .1-1.1c0-.1-.2-.2-.4-.3z"/></svg><span><b>3468 40-7783 · Elsa</b><small>Escribir por WhatsApp</small></span></a>
+   <div class="ci"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#681A69"/><rect x="7" y="10" width="18" height="13" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M7.5 11l8.5 6.5 8.5-6.5" fill="none" stroke="#fff" stroke-width="1.8"/></svg><span><b>sermaestria5.0@gmail.com</b><small>Correo electrónico</small></span><button class="cp" id="cpMail" type="button">Copiar</button></div>
+   <a class="ci" href="https://www.instagram.com/sermaestria/" target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#F8C864"/><stop offset=".45" stop-color="#E1306C"/><stop offset="1" stop-color="#833AB4"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#ig)"/><rect x="8" y="8" width="16" height="16" rx="5" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16" cy="16" r="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="21" cy="11" r="1.2" fill="#fff"/></svg><span><b>@Sermaestria</b><small>Instagram y Facebook</small></span></a>
+  </div>
+ </div>
+</div>
+</div>
+
+<!-- ============ TALLERES ============ -->
+<div class="view" data-view="talleres" hidden>
+<div class="seg wrap" aria-label="Talleres y voces"><a href="#talleres" data-sub="talleres">Encuentros</a><a href="#voces" data-sub="voces">Voces de la comunidad</a></div>
+<section class="sub" data-sub="talleres">
+ <div class="wrap">
+  <div class="sh"><p class="kick">Talleres</p><h2>Los 14 encuentros</h2><p>Tocá el buscador para filtrar por destinatarios o nivel. Cada encuentro abre su ficha con materiales, asistencia, comentarios y fotos.</p></div>
+  <div class="flt"><div class="sbx" id="sbx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input class="fld" id="rq" type="search" placeholder="Buscar un taller o un tema…" aria-label="Buscar en los encuentros" aria-controls="fp" aria-expanded="false" autocomplete="off"><div class="fp" id="fp" hidden><p>Filtrar por destinatarios o nivel</p><div class="chips w" id="rf" role="group" aria-label="Filtrar encuentros"></div></div></div><button class="af" id="af" hidden></button><span class="rc" id="rc"></span></div>
+  <div id="tl"></div>
+ </div>
+</section>
+
+
+<!-- ============ VOCES ============ -->
+
+<section class="sub" data-sub="voces" hidden>
+ <div class="wrap">
+  <div class="sh"><p class="kick">Voces de la comunidad</p><h2>Lo que se llevaron docentes y estudiantes</h2><p>Comentarios escritos al cierre de cada encuentro, transcritos tal como fueron escritos. Filtrá por nivel, por encuentro o buscá una palabra.</p></div>
+
+  <div class="vf"><div class="chips w" id="vn" role="group" aria-label="Filtrar por nivel"></div><select class="fld" id="ve" aria-label="Filtrar por encuentro"></select><input class="fld" id="vq" type="search" placeholder="Buscar en los comentarios…" aria-label="Buscar en los comentarios"></div>
+  <p class="vc" id="vc" aria-live="polite"></p>
+  <div class="ms" id="vl"></div>
+  <p style="text-align:center;margin:16px 0 0"><button class="pill out" id="vm">Ver más comentarios</button></p>
+ </div>
+</section>
+</div>
+
+<!-- ============ ENCUESTA ============ -->
+<div class="view" data-view="miradas" hidden>
+<div class="seg wrap" aria-label="Encuesta y galería"><a href="#encuesta" data-sub="encuesta">Encuesta diagnóstica</a><a href="#galeria" data-sub="galeria">Galería de fotos</a></div>
+<section class="sub" data-sub="encuesta">
+ <div class="wrap">
+  <div class="sh"><p class="kick">Miradas del programa · Antes de empezar</p><h2>Lo que las y los docentes nos contaron</h2><p>Antes de los encuentros se consultó a 47 docentes de Arias sobre inteligencia artificial y bienestar. Sus respuestas ayudaron a pensar un acompañamiento situado en cada comunidad educativa.</p></div>
+  <div class="st">
+   <div style="--c:#681A69"><b>47</b><span>docentes encuestados</span></div>
+   <div style="--c:#5866B0"><b>89%</b><span>ya tuvo contacto con herramientas de IA</span></div>
+   <div style="--c:#b8546d"><b>72%</b><span>quiere formación en IA para la inclusión</span></div>
+   <div style="--c:#3f6f96"><b>77%</b><span>siente malestar físico a veces o con frecuencia</span></div>
+  </div>
+  <p class="perf">Perfil: 68% de nivel primario · 81% de instituciones públicas (gestión estatal) · 51% con más de 11 años de experiencia · área más frecuente: Lengua y Ciencias Sociales (47%).</p>
+  <div class="tabs" role="tablist" aria-label="Ejes de la encuesta" id="tabs"></div>
+  <div id="eje" role="tabpanel" aria-live="polite"></div>
+  <div class="trans"><p><b>En síntesis:</b> docentes con contacto previo con la IA y ganas de formarse, que la miran con cuidado pedagógico desde un contexto de estrés y carga de trabajo. Por eso el programa une tecnología, bienestar y educación.</p></div>
+ </div>
+</section>
+<section class="sub" data-sub="galeria" hidden>
+ <div class="wrap">
+  <div class="sh"><p class="kick">Miradas del programa · Galería</p><h2>Momentos del recorrido</h2><p id="gc"></p></div>
+  <div class="chips" id="gf" role="group" aria-label="Filtrar fotos por encuentro" style="margin-bottom:20px"></div>
+  <div class="gr" id="gr"></div>
+  <p style="text-align:center;margin:28px 0 0"><button class="pill out" id="gm">Ver más fotos</button></p>
+ </div>
+</section>
+</div>
+
+<!-- ============ MATERIALES ============ -->
+<div class="view" data-view="materiales" hidden>
+<section>
+ <div class="wrap">
+  <div class="sh"><p class="kick">Materiales digitales</p><h2>Ebooks para seguir aprendiendo</h2><p>Los libros digitales que acompañan las capacitaciones, organizados en cuatro fases. Se leen y se descargan desde Google Drive.</p></div>
+  <div class="chips w" id="mf" role="tablist" aria-label="Fases de los materiales"></div>
+  <div id="mz" aria-live="polite"></div>
+  <div class="ebs" id="ml"></div>
+ </div>
+</section>
+</div>
+
+
+</main>
+
+<footer>
+ <div class="gl"></div>
+ <div class="wrap">
+  <img class="lg2" src="img/logo/logo-ser-maestria.png" alt="Logo de Ser maestrIA" width="110" height="145">
+  <div><p style="font:600 20px Poppins,sans-serif">Ser maestr<span class="ia">IA</span></p><p>Donde la vocación se encuentra con la innovación. Programa de Arias (Córdoba) · Ciclo 2026.</p></div>
+  <div class="fc"><b style="font-family:Poppins">Contacto</b><span>WhatsApp: <a href="https://wa.me/5493468642652" target="_blank" rel="noopener">3468 64-2652 (Ale)</a> · <a href="https://wa.me/5493468407783" target="_blank" rel="noopener">3468 40-7783 (Elsa)</a></span><span>sermaestria5.0@gmail.com</span><span><a href="https://www.instagram.com/sermaestria/" target="_blank" rel="noopener">@Sermaestria</a> en Instagram y Facebook</span></div>
+ </div>
+</footer>
+
+<dialog id="sh" aria-labelledby="shT"><div class="sp" id="sp"></div></dialog>
+<dialog id="lb" aria-label="Foto ampliada"><div class="lbx"><div class="top"><span id="lbc"></span><button class="ib" id="lbx" aria-label="Cerrar foto">✕</button></div><figure><button class="ib" id="lbp" aria-label="Foto anterior">‹</button><img id="lbi" alt=""><button class="ib" id="lbn" aria-label="Foto siguiente">›</button></figure><p id="lbt"></p></div></dialog>
+
+<script src="js/datos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
